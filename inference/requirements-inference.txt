@@ -1,0 +1,5 @@
+# Model inference scripts (NOT run during verification; running them sends data to the model provider and incurs cost).
+# SDK version recorded in the run configuration files of the repeat and reasoning runs:
+anthropic==2.3.0
+# Blinded-review sample export (full_12656/blind_review.py) writes reader workbooks:
+openpyxl  # version not recorded in the run records

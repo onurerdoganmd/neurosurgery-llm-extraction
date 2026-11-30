@@ -1,0 +1,448 @@
+{
+ "source": "FAMILIES in analysis/scripts/06_subcategory_deep.py (parsed, unchanged)",
+ "status": "Defined post hoc from the clinical meaning of the taxonomy codes, before inspection of the model-annotator confusion matrix and before the blinded-review sample was drawn. All family-based analyses are exploratory.",
+ "n_families": 21,
+ "families": [
+  {
+   "family": "TRAUMA_CRANIAL",
+   "axis_description_tr": "ağırlık (TBI hafif/orta/ağır) × lezyon tipi (SDH/EDH/SAH/kontüzyon/kırık) × SDH zamanı",
+   "codes": [
+    "TRAUMA_TBI_MILD",
+    "TRAUMA_TBI_MOD",
+    "TRAUMA_TBI_SEV",
+    "TRAUMA_SDH_ACUTE",
+    "TRAUMA_SDH_SUBACUTE",
+    "TRAUMA_SDH_CHRONIC",
+    "TRAUMA_EDH",
+    "TRAUMA_SAH",
+    "TRAUMA_CONTUSION",
+    "TRAUMA_SKULL",
+    "TRAUMA_PENETRATING"
+   ],
+   "primary_categories": [
+    "TRAUMA"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "TRAUMA_SPINAL",
+   "axis_description_tr": "seviye (servikal/torakal/lomber) × kord yaralanması",
+   "codes": [
+    "TRAUMA_SPINE_CERV",
+    "TRAUMA_SPINE_THOR",
+    "TRAUMA_SPINE_LUMB",
+    "TRAUMA_SCI"
+   ],
+   "primary_categories": [
+    "TRAUMA"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "VASC_SAH_ANEUR",
+   "axis_description_tr": "anevrizma durumu",
+   "codes": [
+    "VASC_SAH_ANEUR",
+    "VASC_SAH_NONANEUR",
+    "VASC_ANEUR_UNRUPT"
+   ],
+   "primary_categories": [
+    "VASC"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "VASC_ICH",
+   "axis_description_tr": "etiyoloji (hipertansif) × yer (lober/infratentoryal)",
+   "codes": [
+    "VASC_ICH_HYPERT",
+    "VASC_ICH_LOBAR",
+    "VASC_ICH_INFRATENT"
+   ],
+   "primary_categories": [
+    "VASC"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "VASC_MALFORMATION",
+   "axis_description_tr": "malformasyon tipi (görüntüleme/anjiyo)",
+   "codes": [
+    "VASC_AVM",
+    "VASC_DAVF",
+    "VASC_CAVERNOMA"
+   ],
+   "primary_categories": [
+    "VASC"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "VASC_ISCHEMIC",
+   "axis_description_tr": "damar/etiyoloji",
+   "codes": [
+    "VASC_STROKE_LVO",
+    "VASC_STROKE_OTHER",
+    "VASC_MOYA",
+    "VASC_DISSECTION"
+   ],
+   "primary_categories": [
+    "VASC"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "TUMOR_META_BRAIN",
+   "axis_description_tr": "lezyon sayısı",
+   "codes": [
+    "TUMOR_META_SINGLE",
+    "TUMOR_META_MULT"
+   ],
+   "primary_categories": [
+    "TUMOR"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "TUMOR_PRIMARY_INTRACRANIAL",
+   "axis_description_tr": "histoloji/derece (patoloji gerekir) × yer (kafa tabanı/intraventriküler) × yaş (pediatrik)",
+   "codes": [
+    "TUMOR_GLIOMA_LG",
+    "TUMOR_GLIOMA_HG",
+    "TUMOR_GBM",
+    "TUMOR_MENING",
+    "TUMOR_PITUIT",
+    "TUMOR_SCHWAN",
+    "TUMOR_SKULL_BASE",
+    "TUMOR_INTRAVENT",
+    "TUMOR_PEDIATRIC"
+   ],
+   "primary_categories": [
+    "TUMOR"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "TUMOR_SPINAL",
+   "axis_description_tr": "primer/metastaz",
+   "codes": [
+    "TUMOR_META_SPINE",
+    "TUMOR_SPINE_PRIM"
+   ],
+   "primary_categories": [
+    "TUMOR"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "SPINE_DEG_CERV",
+   "axis_description_tr": "disk × darlık × miyelopati",
+   "codes": [
+    "SPINE_CERV_DISC",
+    "SPINE_CERV_STEN",
+    "SPINE_CERV_MYEL"
+   ],
+   "primary_categories": [
+    "SPINE_DEG"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "SPINE_DEG_THORACOLUMBAR",
+   "axis_description_tr": "disk × darlık × kayma × instabilite × faset × komşu segment",
+   "codes": [
+    "SPINE_LUMB_DISC",
+    "SPINE_LUMB_STEN",
+    "SPINE_FORAM_STEN",
+    "SPINE_SPONDY",
+    "SPINE_THOR_DISC",
+    "SPINE_INSTAB",
+    "SPINE_FACET",
+    "SPINE_ADJACENT"
+   ],
+   "primary_categories": [
+    "SPINE_DEG"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "HYDRO_TYPE",
+   "axis_description_tr": "zaman (akut) × mekanizma (obstrüktif/komünikan) × NPH × konjenital (PEDS_HYDRO_CONG ile aynı tanı)",
+   "codes": [
+    "HYDRO_NPH",
+    "HYDRO_OBSTRUCT",
+    "HYDRO_COMM",
+    "HYDRO_ACUTE",
+    "HYDRO_CONG",
+    "PEDS_HYDRO_CONG"
+   ],
+   "primary_categories": [
+    "HYDRO",
+    "PEDS"
+   ],
+   "spans_primary_categories": true
+  },
+  {
+   "family": "CSF_DEVICE",
+   "axis_description_tr": "şant/ETV komplikasyonu tipi (INFECT_DEVICE ile örtüşür)",
+   "codes": [
+    "HYDRO_SHUNT_MAL",
+    "HYDRO_SHUNT_INF",
+    "HYDRO_ETV_FAIL",
+    "HYDRO_SLIT_VENT",
+    "INFECT_DEVICE"
+   ],
+   "primary_categories": [
+    "HYDRO",
+    "INFECT"
+   ],
+   "spans_primary_categories": true
+  },
+  {
+   "family": "INFECT_CRANIAL",
+   "axis_description_tr": "yer × etken",
+   "codes": [
+    "INFECT_ABSCESS_BRAIN",
+    "INFECT_ABSCESS_EPID_CRAN",
+    "INFECT_EMPYEMA",
+    "INFECT_MENING_BACT",
+    "INFECT_MENING_OTHER",
+    "INFECT_VENTRIC",
+    "INFECT_ENCEPH"
+   ],
+   "primary_categories": [
+    "INFECT"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "INFECT_SPINAL",
+   "axis_description_tr": "abse × diskit",
+   "codes": [
+    "INFECT_ABSCESS_EPID_SPIN",
+    "INFECT_DISCITIS"
+   ],
+   "primary_categories": [
+    "INFECT"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "FUNC_FACIAL_PAIN",
+   "axis_description_tr": "TN tipi (ağrı paterni)",
+   "codes": [
+    "FUNC_TN1",
+    "FUNC_TN2",
+    "FUNC_TN_SYMP",
+    "FUNC_TN_NEUROPATH",
+    "FUNC_GPN"
+   ],
+   "primary_categories": [
+    "FUNC"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "PEDS_CRANIO",
+   "axis_description_tr": "sütür",
+   "codes": [
+    "PEDS_CRANIO_SAGI",
+    "PEDS_CRANIO_CORON",
+    "PEDS_CRANIO_METOP",
+    "PEDS_CRANIO_LAMB",
+    "PEDS_CRANIO_SYND"
+   ],
+   "primary_categories": [
+    "PEDS"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "PEDS_DYSRAPHISM",
+   "axis_description_tr": "disrafizm tipi",
+   "codes": [
+    "PEDS_MMC",
+    "PEDS_TETHER",
+    "PEDS_LIPOMA"
+   ],
+   "primary_categories": [
+    "PEDS"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "PERIPH_ENTRAPMENT",
+   "axis_description_tr": "sinir",
+   "codes": [
+    "PERIPH_CTS",
+    "PERIPH_CUBITAL",
+    "PERIPH_GUYON",
+    "PERIPH_TARSAL",
+    "PERIPH_MERALGIA",
+    "PERIPH_PERONEAL"
+   ],
+   "primary_categories": [
+    "PERIPH"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "PERIPH_INJURY",
+   "axis_description_tr": "ağırlık × pleksus",
+   "codes": [
+    "PERIPH_TRAUMA_MILD",
+    "PERIPH_TRAUMA_SEV",
+    "PERIPH_BRACHIAL"
+   ],
+   "primary_categories": [
+    "PERIPH"
+   ],
+   "spans_primary_categories": false
+  },
+  {
+   "family": "OTHER_RESIDUAL",
+   "axis_description_tr": "kalıntı/işlevsel kodlar (cerrahi dışı / normal / belirsiz / nöroloji / kontrol / ikinci görüş)",
+   "codes": [
+    "OTHER_NONSURG",
+    "OTHER_NORMAL",
+    "OTHER_UNCLEAR",
+    "OTHER_NEURO_ONLY",
+    "OTHER_FOLLOWUP",
+    "OTHER_SECOND_OPIN"
+   ],
+   "primary_categories": [
+    "OTHER"
+   ],
+   "spans_primary_categories": false
+  }
+ ],
+ "codes_not_in_a_multicode_family": [
+  "HYDRO_IIH",
+  "HYDRO_CSF_LEAK",
+  "INFECT_POSTOP",
+  "FUNC_HFS",
+  "FUNC_MOVE_DIS",
+  "FUNC_EPILEPSY",
+  "FUNC_PAIN_CHRONIC",
+  "FUNC_SPASTICITY",
+  "PEDS_CHIARI_1",
+  "PEDS_CHIARI_2",
+  "PEDS_ENCEPH",
+  "PEDS_ARACHNOID",
+  "PEDS_DERMOID",
+  "PERIPH_THORACIC",
+  "PERIPH_TUMOR"
+ ],
+ "rules": {
+  "code_not_in_a_family": "the code is its own group (fam = FAM.get(code, code))",
+  "missing_subcategory": "an empty code is its own group, so a missing model subcategory never matches; in the hierarchical typing it counts as a between-primary-category disagreement",
+  "hierarchy": [
+   "same overlap family",
+   "different families, same primary category",
+   "different primary categories"
+  ],
+  "primary_category_from_code": "taxonomy primary category of the code (prefix rule for codes not in the taxonomy)"
+ },
+ "code_to_family": {
+  "TRAUMA_TBI_MILD": "TRAUMA_CRANIAL",
+  "TRAUMA_TBI_MOD": "TRAUMA_CRANIAL",
+  "TRAUMA_TBI_SEV": "TRAUMA_CRANIAL",
+  "TRAUMA_SDH_ACUTE": "TRAUMA_CRANIAL",
+  "TRAUMA_SDH_SUBACUTE": "TRAUMA_CRANIAL",
+  "TRAUMA_SDH_CHRONIC": "TRAUMA_CRANIAL",
+  "TRAUMA_EDH": "TRAUMA_CRANIAL",
+  "TRAUMA_SAH": "TRAUMA_CRANIAL",
+  "TRAUMA_CONTUSION": "TRAUMA_CRANIAL",
+  "TRAUMA_SKULL": "TRAUMA_CRANIAL",
+  "TRAUMA_PENETRATING": "TRAUMA_CRANIAL",
+  "TRAUMA_SPINE_CERV": "TRAUMA_SPINAL",
+  "TRAUMA_SPINE_THOR": "TRAUMA_SPINAL",
+  "TRAUMA_SPINE_LUMB": "TRAUMA_SPINAL",
+  "TRAUMA_SCI": "TRAUMA_SPINAL",
+  "VASC_SAH_ANEUR": "VASC_SAH_ANEUR",
+  "VASC_SAH_NONANEUR": "VASC_SAH_ANEUR",
+  "VASC_ANEUR_UNRUPT": "VASC_SAH_ANEUR",
+  "VASC_ICH_HYPERT": "VASC_ICH",
+  "VASC_ICH_LOBAR": "VASC_ICH",
+  "VASC_ICH_INFRATENT": "VASC_ICH",
+  "VASC_AVM": "VASC_MALFORMATION",
+  "VASC_DAVF": "VASC_MALFORMATION",
+  "VASC_CAVERNOMA": "VASC_MALFORMATION",
+  "VASC_STROKE_LVO": "VASC_ISCHEMIC",
+  "VASC_STROKE_OTHER": "VASC_ISCHEMIC",
+  "VASC_MOYA": "VASC_ISCHEMIC",
+  "VASC_DISSECTION": "VASC_ISCHEMIC",
+  "TUMOR_META_SINGLE": "TUMOR_META_BRAIN",
+  "TUMOR_META_MULT": "TUMOR_META_BRAIN",
+  "TUMOR_GLIOMA_LG": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_GLIOMA_HG": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_GBM": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_MENING": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_PITUIT": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_SCHWAN": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_SKULL_BASE": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_INTRAVENT": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_PEDIATRIC": "TUMOR_PRIMARY_INTRACRANIAL",
+  "TUMOR_META_SPINE": "TUMOR_SPINAL",
+  "TUMOR_SPINE_PRIM": "TUMOR_SPINAL",
+  "SPINE_CERV_DISC": "SPINE_DEG_CERV",
+  "SPINE_CERV_STEN": "SPINE_DEG_CERV",
+  "SPINE_CERV_MYEL": "SPINE_DEG_CERV",
+  "SPINE_LUMB_DISC": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_LUMB_STEN": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_FORAM_STEN": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_SPONDY": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_THOR_DISC": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_INSTAB": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_FACET": "SPINE_DEG_THORACOLUMBAR",
+  "SPINE_ADJACENT": "SPINE_DEG_THORACOLUMBAR",
+  "HYDRO_NPH": "HYDRO_TYPE",
+  "HYDRO_OBSTRUCT": "HYDRO_TYPE",
+  "HYDRO_COMM": "HYDRO_TYPE",
+  "HYDRO_ACUTE": "HYDRO_TYPE",
+  "HYDRO_CONG": "HYDRO_TYPE",
+  "PEDS_HYDRO_CONG": "HYDRO_TYPE",
+  "HYDRO_SHUNT_MAL": "CSF_DEVICE",
+  "HYDRO_SHUNT_INF": "CSF_DEVICE",
+  "HYDRO_ETV_FAIL": "CSF_DEVICE",
+  "HYDRO_SLIT_VENT": "CSF_DEVICE",
+  "INFECT_DEVICE": "CSF_DEVICE",
+  "INFECT_ABSCESS_BRAIN": "INFECT_CRANIAL",
+  "INFECT_ABSCESS_EPID_CRAN": "INFECT_CRANIAL",
+  "INFECT_EMPYEMA": "INFECT_CRANIAL",
+  "INFECT_MENING_BACT": "INFECT_CRANIAL",
+  "INFECT_MENING_OTHER": "INFECT_CRANIAL",
+  "INFECT_VENTRIC": "INFECT_CRANIAL",
+  "INFECT_ENCEPH": "INFECT_CRANIAL",
+  "INFECT_ABSCESS_EPID_SPIN": "INFECT_SPINAL",
+  "INFECT_DISCITIS": "INFECT_SPINAL",
+  "FUNC_TN1": "FUNC_FACIAL_PAIN",
+  "FUNC_TN2": "FUNC_FACIAL_PAIN",
+  "FUNC_TN_SYMP": "FUNC_FACIAL_PAIN",
+  "FUNC_TN_NEUROPATH": "FUNC_FACIAL_PAIN",
+  "FUNC_GPN": "FUNC_FACIAL_PAIN",
+  "PEDS_CRANIO_SAGI": "PEDS_CRANIO",
+  "PEDS_CRANIO_CORON": "PEDS_CRANIO",
+  "PEDS_CRANIO_METOP": "PEDS_CRANIO",
+  "PEDS_CRANIO_LAMB": "PEDS_CRANIO",
+  "PEDS_CRANIO_SYND": "PEDS_CRANIO",
+  "PEDS_MMC": "PEDS_DYSRAPHISM",
+  "PEDS_TETHER": "PEDS_DYSRAPHISM",
+  "PEDS_LIPOMA": "PEDS_DYSRAPHISM",
+  "PERIPH_CTS": "PERIPH_ENTRAPMENT",
+  "PERIPH_CUBITAL": "PERIPH_ENTRAPMENT",
+  "PERIPH_GUYON": "PERIPH_ENTRAPMENT",
+  "PERIPH_TARSAL": "PERIPH_ENTRAPMENT",
+  "PERIPH_MERALGIA": "PERIPH_ENTRAPMENT",
+  "PERIPH_PERONEAL": "PERIPH_ENTRAPMENT",
+  "PERIPH_TRAUMA_MILD": "PERIPH_INJURY",
+  "PERIPH_TRAUMA_SEV": "PERIPH_INJURY",
+  "PERIPH_BRACHIAL": "PERIPH_INJURY",
+  "OTHER_NONSURG": "OTHER_RESIDUAL",
+  "OTHER_NORMAL": "OTHER_RESIDUAL",
+  "OTHER_UNCLEAR": "OTHER_RESIDUAL",
+  "OTHER_NEURO_ONLY": "OTHER_RESIDUAL",
+  "OTHER_FOLLOWUP": "OTHER_RESIDUAL",
+  "OTHER_SECOND_OPIN": "OTHER_RESIDUAL"
+ }
+}

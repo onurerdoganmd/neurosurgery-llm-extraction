@@ -1,0 +1,537 @@
+{
+ "source": "data/raw/taxonomy.csv of the analysis project (exported from the annotation application)",
+ "primary_categories": [
+  {
+   "code": "TRAUMA",
+   "label": "Traumatic Injury",
+   "description": "Fall, accident, SDH, EDH, skull fracture, traumatic SAH, spinal trauma",
+   "subcategories": [
+    {
+     "code": "TRAUMA_TBI_MILD",
+     "label": "Mild TBI (GCS 13-15)"
+    },
+    {
+     "code": "TRAUMA_TBI_MOD",
+     "label": "Moderate TBI (GCS 9-12)"
+    },
+    {
+     "code": "TRAUMA_TBI_SEV",
+     "label": "Severe TBI (GCS 3-8)"
+    },
+    {
+     "code": "TRAUMA_SDH_ACUTE",
+     "label": "Acute SDH (<3 days)"
+    },
+    {
+     "code": "TRAUMA_SDH_SUBACUTE",
+     "label": "Subacute SDH (3-21 days)"
+    },
+    {
+     "code": "TRAUMA_SDH_CHRONIC",
+     "label": "Chronic SDH (>21 days)"
+    },
+    {
+     "code": "TRAUMA_EDH",
+     "label": "Epidural Hematoma"
+    },
+    {
+     "code": "TRAUMA_SAH",
+     "label": "Traumatic SAH"
+    },
+    {
+     "code": "TRAUMA_CONTUSION",
+     "label": "Contusion/DAI"
+    },
+    {
+     "code": "TRAUMA_SKULL",
+     "label": "Skull Fracture"
+    },
+    {
+     "code": "TRAUMA_SPINE_CERV",
+     "label": "Cervical Spine Injury"
+    },
+    {
+     "code": "TRAUMA_SPINE_THOR",
+     "label": "Thoracic Spine Injury"
+    },
+    {
+     "code": "TRAUMA_SPINE_LUMB",
+     "label": "Lumbar Spine Injury"
+    },
+    {
+     "code": "TRAUMA_SCI",
+     "label": "Spinal Cord Injury"
+    },
+    {
+     "code": "TRAUMA_PENETRATING",
+     "label": "Penetrating Injury"
+    }
+   ]
+  },
+  {
+   "code": "VASC",
+   "label": "Cerebrovascular",
+   "description": "Spontaneous SAH, ICH, aneurysm, AVM, stroke, infarct",
+   "subcategories": [
+    {
+     "code": "VASC_SAH_ANEUR",
+     "label": "Aneurysmal SAH"
+    },
+    {
+     "code": "VASC_SAH_NONANEUR",
+     "label": "Non-aneurysmal SAH"
+    },
+    {
+     "code": "VASC_ANEUR_UNRUPT",
+     "label": "Unruptured Aneurysm"
+    },
+    {
+     "code": "VASC_ICH_HYPERT",
+     "label": "Hypertensive ICH"
+    },
+    {
+     "code": "VASC_ICH_LOBAR",
+     "label": "Lobar ICH"
+    },
+    {
+     "code": "VASC_ICH_INFRATENT",
+     "label": "Infratentorial ICH"
+    },
+    {
+     "code": "VASC_AVM",
+     "label": "AVM"
+    },
+    {
+     "code": "VASC_DAVF",
+     "label": "Dural AV Fistula"
+    },
+    {
+     "code": "VASC_CAVERNOMA",
+     "label": "Cavernous Malformation"
+    },
+    {
+     "code": "VASC_STROKE_LVO",
+     "label": "Large Vessel Occlusion"
+    },
+    {
+     "code": "VASC_STROKE_OTHER",
+     "label": "Other Ischemic Stroke"
+    },
+    {
+     "code": "VASC_MOYA",
+     "label": "Moyamoya Disease"
+    },
+    {
+     "code": "VASC_DISSECTION",
+     "label": "Arterial Dissection"
+    }
+   ]
+  },
+  {
+   "code": "TUMOR",
+   "label": "CNS Neoplasm",
+   "description": "Mass, tumor, metastasis, glioma, meningioma, pituitary",
+   "subcategories": [
+    {
+     "code": "TUMOR_GLIOMA_LG",
+     "label": "Low-Grade Glioma (WHO 1-2)"
+    },
+    {
+     "code": "TUMOR_GLIOMA_HG",
+     "label": "High-Grade Glioma (WHO 3-4)"
+    },
+    {
+     "code": "TUMOR_GBM",
+     "label": "Glioblastoma (IDH-wildtype)"
+    },
+    {
+     "code": "TUMOR_MENING",
+     "label": "Meningioma"
+    },
+    {
+     "code": "TUMOR_PITUIT",
+     "label": "Pituitary Adenoma"
+    },
+    {
+     "code": "TUMOR_SCHWAN",
+     "label": "Schwannoma"
+    },
+    {
+     "code": "TUMOR_META_SINGLE",
+     "label": "Single Brain Metastasis"
+    },
+    {
+     "code": "TUMOR_META_MULT",
+     "label": "Multiple Brain Metastases"
+    },
+    {
+     "code": "TUMOR_META_SPINE",
+     "label": "Spinal Metastasis"
+    },
+    {
+     "code": "TUMOR_SKULL_BASE",
+     "label": "Skull Base Tumor"
+    },
+    {
+     "code": "TUMOR_SPINE_PRIM",
+     "label": "Primary Spinal Tumor"
+    },
+    {
+     "code": "TUMOR_INTRAVENT",
+     "label": "Intraventricular Tumor"
+    },
+    {
+     "code": "TUMOR_PEDIATRIC",
+     "label": "Pediatric Brain Tumor"
+    }
+   ]
+  },
+  {
+   "code": "SPINE_DEG",
+   "label": "Degenerative Spine",
+   "description": "Disc herniation, stenosis, spondylolisthesis, radiculopathy",
+   "subcategories": [
+    {
+     "code": "SPINE_CERV_DISC",
+     "label": "Cervical Disc Herniation"
+    },
+    {
+     "code": "SPINE_CERV_STEN",
+     "label": "Cervical Stenosis"
+    },
+    {
+     "code": "SPINE_CERV_MYEL",
+     "label": "Cervical Myelopathy"
+    },
+    {
+     "code": "SPINE_LUMB_DISC",
+     "label": "Lumbar Disc Herniation"
+    },
+    {
+     "code": "SPINE_LUMB_STEN",
+     "label": "Lumbar Stenosis"
+    },
+    {
+     "code": "SPINE_FORAM_STEN",
+     "label": "Foraminal Stenosis"
+    },
+    {
+     "code": "SPINE_SPONDY",
+     "label": "Spondylolisthesis"
+    },
+    {
+     "code": "SPINE_THOR_DISC",
+     "label": "Thoracic Disc Herniation"
+    },
+    {
+     "code": "SPINE_INSTAB",
+     "label": "Spinal Instability"
+    },
+    {
+     "code": "SPINE_FACET",
+     "label": "Facet Arthropathy"
+    },
+    {
+     "code": "SPINE_ADJACENT",
+     "label": "Adjacent Segment Disease"
+    }
+   ]
+  },
+  {
+   "code": "HYDRO",
+   "label": "Hydrocephalus/CSF",
+   "description": "Hydrocephalus, VP shunt, NPH, shunt malfunction",
+   "subcategories": [
+    {
+     "code": "HYDRO_NPH",
+     "label": "Normal Pressure Hydrocephalus"
+    },
+    {
+     "code": "HYDRO_OBSTRUCT",
+     "label": "Obstructive Hydrocephalus"
+    },
+    {
+     "code": "HYDRO_COMM",
+     "label": "Communicating Hydrocephalus"
+    },
+    {
+     "code": "HYDRO_ACUTE",
+     "label": "Acute Hydrocephalus"
+    },
+    {
+     "code": "HYDRO_SHUNT_MAL",
+     "label": "Shunt Malfunction"
+    },
+    {
+     "code": "HYDRO_SHUNT_INF",
+     "label": "Shunt Infection"
+    },
+    {
+     "code": "HYDRO_ETV_FAIL",
+     "label": "ETV Failure"
+    },
+    {
+     "code": "HYDRO_IIH",
+     "label": "Idiopathic Intracranial Hypertension"
+    },
+    {
+     "code": "HYDRO_CSF_LEAK",
+     "label": "CSF Leak"
+    },
+    {
+     "code": "HYDRO_SLIT_VENT",
+     "label": "Slit Ventricle Syndrome"
+    },
+    {
+     "code": "HYDRO_CONG",
+     "label": "Congenital Hydrocephalus"
+    }
+   ]
+  },
+  {
+   "code": "INFECT",
+   "label": "CNS Infection",
+   "description": "Meningitis, abscess, empyema, discitis",
+   "subcategories": [
+    {
+     "code": "INFECT_ABSCESS_BRAIN",
+     "label": "Brain Abscess"
+    },
+    {
+     "code": "INFECT_ABSCESS_EPID_CRAN",
+     "label": "Cranial Epidural Abscess"
+    },
+    {
+     "code": "INFECT_ABSCESS_EPID_SPIN",
+     "label": "Spinal Epidural Abscess"
+    },
+    {
+     "code": "INFECT_EMPYEMA",
+     "label": "Subdural Empyema"
+    },
+    {
+     "code": "INFECT_MENING_BACT",
+     "label": "Bacterial Meningitis"
+    },
+    {
+     "code": "INFECT_MENING_OTHER",
+     "label": "Other Meningitis"
+    },
+    {
+     "code": "INFECT_VENTRIC",
+     "label": "Ventriculitis"
+    },
+    {
+     "code": "INFECT_DISCITIS",
+     "label": "Discitis/Osteomyelitis"
+    },
+    {
+     "code": "INFECT_DEVICE",
+     "label": "Device-Related Infection"
+    },
+    {
+     "code": "INFECT_POSTOP",
+     "label": "Post-Operative Infection"
+    },
+    {
+     "code": "INFECT_ENCEPH",
+     "label": "Encephalitis"
+    }
+   ]
+  },
+  {
+   "code": "FUNC",
+   "label": "Functional/Pain",
+   "description": "Trigeminal neuralgia, hemifacial spasm, movement disorders",
+   "subcategories": [
+    {
+     "code": "FUNC_TN1",
+     "label": "Trigeminal Neuralgia Type 1 (>50% episodic)"
+    },
+    {
+     "code": "FUNC_TN2",
+     "label": "Trigeminal Neuralgia Type 2 (>50% constant)"
+    },
+    {
+     "code": "FUNC_TN_SYMP",
+     "label": "Symptomatic TN (MS-related)"
+    },
+    {
+     "code": "FUNC_TN_NEUROPATH",
+     "label": "Trigeminal Neuropathic Pain"
+    },
+    {
+     "code": "FUNC_HFS",
+     "label": "Hemifacial Spasm"
+    },
+    {
+     "code": "FUNC_GPN",
+     "label": "Glossopharyngeal Neuralgia"
+    },
+    {
+     "code": "FUNC_MOVE_DIS",
+     "label": "Movement Disorder (DBS candidate)"
+    },
+    {
+     "code": "FUNC_EPILEPSY",
+     "label": "Epilepsy Surgery"
+    },
+    {
+     "code": "FUNC_PAIN_CHRONIC",
+     "label": "Chronic Pain Syndrome"
+    },
+    {
+     "code": "FUNC_SPASTICITY",
+     "label": "Spasticity (ITB candidate)"
+    }
+   ]
+  },
+  {
+   "code": "PEDS",
+   "label": "Pediatric/Congenital",
+   "description": "Craniosynostosis, Chiari, myelomeningocele",
+   "subcategories": [
+    {
+     "code": "PEDS_CRANIO_SAGI",
+     "label": "Sagittal Craniosynostosis"
+    },
+    {
+     "code": "PEDS_CRANIO_CORON",
+     "label": "Coronal Craniosynostosis"
+    },
+    {
+     "code": "PEDS_CRANIO_METOP",
+     "label": "Metopic Craniosynostosis"
+    },
+    {
+     "code": "PEDS_CRANIO_LAMB",
+     "label": "Lambdoid Craniosynostosis"
+    },
+    {
+     "code": "PEDS_CRANIO_SYND",
+     "label": "Syndromic Craniosynostosis"
+    },
+    {
+     "code": "PEDS_CHIARI_1",
+     "label": "Chiari Malformation Type 1"
+    },
+    {
+     "code": "PEDS_CHIARI_2",
+     "label": "Chiari Malformation Type 2"
+    },
+    {
+     "code": "PEDS_MMC",
+     "label": "Myelomeningocele"
+    },
+    {
+     "code": "PEDS_TETHER",
+     "label": "Tethered Cord"
+    },
+    {
+     "code": "PEDS_ENCEPH",
+     "label": "Encephalocele"
+    },
+    {
+     "code": "PEDS_ARACHNOID",
+     "label": "Arachnoid Cyst"
+    },
+    {
+     "code": "PEDS_LIPOMA",
+     "label": "Spinal Lipoma"
+    },
+    {
+     "code": "PEDS_DERMOID",
+     "label": "Dermoid/Epidermoid"
+    },
+    {
+     "code": "PEDS_HYDRO_CONG",
+     "label": "Congenital Hydrocephalus"
+    }
+   ]
+  },
+  {
+   "code": "PERIPH",
+   "label": "Peripheral Nerve",
+   "description": "Carpal tunnel, ulnar neuropathy, nerve tumor",
+   "subcategories": [
+    {
+     "code": "PERIPH_CTS",
+     "label": "Carpal Tunnel Syndrome"
+    },
+    {
+     "code": "PERIPH_CUBITAL",
+     "label": "Cubital Tunnel Syndrome"
+    },
+    {
+     "code": "PERIPH_GUYON",
+     "label": "Guyon's Canal Syndrome"
+    },
+    {
+     "code": "PERIPH_THORACIC",
+     "label": "Thoracic Outlet Syndrome"
+    },
+    {
+     "code": "PERIPH_BRACHIAL",
+     "label": "Brachial Plexus Injury"
+    },
+    {
+     "code": "PERIPH_TUMOR",
+     "label": "Peripheral Nerve Tumor"
+    },
+    {
+     "code": "PERIPH_TRAUMA_MILD",
+     "label": "Nerve Injury - Mild (Sunderland 1-2)"
+    },
+    {
+     "code": "PERIPH_TRAUMA_SEV",
+     "label": "Nerve Injury - Severe (Sunderland 3-5)"
+    },
+    {
+     "code": "PERIPH_PERONEAL",
+     "label": "Peroneal Nerve Palsy"
+    },
+    {
+     "code": "PERIPH_MERALGIA",
+     "label": "Meralgia Paresthetica"
+    },
+    {
+     "code": "PERIPH_TARSAL",
+     "label": "Tarsal Tunnel Syndrome"
+    }
+   ]
+  },
+  {
+   "code": "OTHER",
+   "label": "Other/Non-surgical",
+   "description": "No neurosurgical pathology, unclear",
+   "subcategories": [
+    {
+     "code": "OTHER_NONSURG",
+     "label": "Non-Surgical Consultation"
+    },
+    {
+     "code": "OTHER_NORMAL",
+     "label": "Normal Findings"
+    },
+    {
+     "code": "OTHER_UNCLEAR",
+     "label": "Unclear Diagnosis"
+    },
+    {
+     "code": "OTHER_NEURO_ONLY",
+     "label": "Neurology-Only Condition"
+    },
+    {
+     "code": "OTHER_FOLLOWUP",
+     "label": "Follow-up Visit"
+    },
+    {
+     "code": "OTHER_SECOND_OPIN",
+     "label": "Second Opinion"
+    }
+   ]
+  }
+ ],
+ "n_primary": 10,
+ "n_subcategories": 115
+}

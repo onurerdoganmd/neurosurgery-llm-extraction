@@ -1,0 +1,126 @@
+primary_code,primary_label,primary_description,subcategory_code,subcategory_label
+TRAUMA,Traumatic Injury,"Fall, accident, SDH, EDH, skull fracture, traumatic SAH, spinal trauma",,
+VASC,Cerebrovascular,"Spontaneous SAH, ICH, aneurysm, AVM, stroke, infarct",,
+TUMOR,CNS Neoplasm,"Mass, tumor, metastasis, glioma, meningioma, pituitary",,
+SPINE_DEG,Degenerative Spine,"Disc herniation, stenosis, spondylolisthesis, radiculopathy",,
+HYDRO,Hydrocephalus/CSF,"Hydrocephalus, VP shunt, NPH, shunt malfunction",,
+INFECT,CNS Infection,"Meningitis, abscess, empyema, discitis",,
+FUNC,Functional/Pain,"Trigeminal neuralgia, hemifacial spasm, movement disorders",,
+PEDS,Pediatric/Congenital,"Craniosynostosis, Chiari, myelomeningocele",,
+PERIPH,Peripheral Nerve,"Carpal tunnel, ulnar neuropathy, nerve tumor",,
+OTHER,Other/Non-surgical,"No neurosurgical pathology, unclear",,
+TRAUMA,,,TRAUMA_TBI_MILD,Mild TBI (GCS 13-15)
+TRAUMA,,,TRAUMA_TBI_MOD,Moderate TBI (GCS 9-12)
+TRAUMA,,,TRAUMA_TBI_SEV,Severe TBI (GCS 3-8)
+TRAUMA,,,TRAUMA_SDH_ACUTE,Acute SDH (<3 days)
+TRAUMA,,,TRAUMA_SDH_SUBACUTE,Subacute SDH (3-21 days)
+TRAUMA,,,TRAUMA_SDH_CHRONIC,Chronic SDH (>21 days)
+TRAUMA,,,TRAUMA_EDH,Epidural Hematoma
+TRAUMA,,,TRAUMA_SAH,Traumatic SAH
+TRAUMA,,,TRAUMA_CONTUSION,Contusion/DAI
+TRAUMA,,,TRAUMA_SKULL,Skull Fracture
+TRAUMA,,,TRAUMA_SPINE_CERV,Cervical Spine Injury
+TRAUMA,,,TRAUMA_SPINE_THOR,Thoracic Spine Injury
+TRAUMA,,,TRAUMA_SPINE_LUMB,Lumbar Spine Injury
+TRAUMA,,,TRAUMA_SCI,Spinal Cord Injury
+TRAUMA,,,TRAUMA_PENETRATING,Penetrating Injury
+VASC,,,VASC_SAH_ANEUR,Aneurysmal SAH
+VASC,,,VASC_SAH_NONANEUR,Non-aneurysmal SAH
+VASC,,,VASC_ANEUR_UNRUPT,Unruptured Aneurysm
+VASC,,,VASC_ICH_HYPERT,Hypertensive ICH
+VASC,,,VASC_ICH_LOBAR,Lobar ICH
+VASC,,,VASC_ICH_INFRATENT,Infratentorial ICH
+VASC,,,VASC_AVM,AVM
+VASC,,,VASC_DAVF,Dural AV Fistula
+VASC,,,VASC_CAVERNOMA,Cavernous Malformation
+VASC,,,VASC_STROKE_LVO,Large Vessel Occlusion
+VASC,,,VASC_STROKE_OTHER,Other Ischemic Stroke
+VASC,,,VASC_MOYA,Moyamoya Disease
+VASC,,,VASC_DISSECTION,Arterial Dissection
+TUMOR,,,TUMOR_GLIOMA_LG,Low-Grade Glioma (WHO 1-2)
+TUMOR,,,TUMOR_GLIOMA_HG,High-Grade Glioma (WHO 3-4)
+TUMOR,,,TUMOR_GBM,Glioblastoma (IDH-wildtype)
+TUMOR,,,TUMOR_MENING,Meningioma
+TUMOR,,,TUMOR_PITUIT,Pituitary Adenoma
+TUMOR,,,TUMOR_SCHWAN,Schwannoma
+TUMOR,,,TUMOR_META_SINGLE,Single Brain Metastasis
+TUMOR,,,TUMOR_META_MULT,Multiple Brain Metastases
+TUMOR,,,TUMOR_META_SPINE,Spinal Metastasis
+TUMOR,,,TUMOR_SKULL_BASE,Skull Base Tumor
+TUMOR,,,TUMOR_SPINE_PRIM,Primary Spinal Tumor
+TUMOR,,,TUMOR_INTRAVENT,Intraventricular Tumor
+TUMOR,,,TUMOR_PEDIATRIC,Pediatric Brain Tumor
+SPINE_DEG,,,SPINE_CERV_DISC,Cervical Disc Herniation
+SPINE_DEG,,,SPINE_CERV_STEN,Cervical Stenosis
+SPINE_DEG,,,SPINE_CERV_MYEL,Cervical Myelopathy
+SPINE_DEG,,,SPINE_LUMB_DISC,Lumbar Disc Herniation
+SPINE_DEG,,,SPINE_LUMB_STEN,Lumbar Stenosis
+SPINE_DEG,,,SPINE_FORAM_STEN,Foraminal Stenosis
+SPINE_DEG,,,SPINE_SPONDY,Spondylolisthesis
+SPINE_DEG,,,SPINE_THOR_DISC,Thoracic Disc Herniation
+SPINE_DEG,,,SPINE_INSTAB,Spinal Instability
+SPINE_DEG,,,SPINE_FACET,Facet Arthropathy
+SPINE_DEG,,,SPINE_ADJACENT,Adjacent Segment Disease
+HYDRO,,,HYDRO_NPH,Normal Pressure Hydrocephalus
+HYDRO,,,HYDRO_OBSTRUCT,Obstructive Hydrocephalus
+HYDRO,,,HYDRO_COMM,Communicating Hydrocephalus
+HYDRO,,,HYDRO_ACUTE,Acute Hydrocephalus
+HYDRO,,,HYDRO_SHUNT_MAL,Shunt Malfunction
+HYDRO,,,HYDRO_SHUNT_INF,Shunt Infection
+HYDRO,,,HYDRO_ETV_FAIL,ETV Failure
+HYDRO,,,HYDRO_IIH,Idiopathic Intracranial Hypertension
+HYDRO,,,HYDRO_CSF_LEAK,CSF Leak
+HYDRO,,,HYDRO_SLIT_VENT,Slit Ventricle Syndrome
+HYDRO,,,HYDRO_CONG,Congenital Hydrocephalus
+INFECT,,,INFECT_ABSCESS_BRAIN,Brain Abscess
+INFECT,,,INFECT_ABSCESS_EPID_CRAN,Cranial Epidural Abscess
+INFECT,,,INFECT_ABSCESS_EPID_SPIN,Spinal Epidural Abscess
+INFECT,,,INFECT_EMPYEMA,Subdural Empyema
+INFECT,,,INFECT_MENING_BACT,Bacterial Meningitis
+INFECT,,,INFECT_MENING_OTHER,Other Meningitis
+INFECT,,,INFECT_VENTRIC,Ventriculitis
+INFECT,,,INFECT_DISCITIS,Discitis/Osteomyelitis
+INFECT,,,INFECT_DEVICE,Device-Related Infection
+INFECT,,,INFECT_POSTOP,Post-Operative Infection
+INFECT,,,INFECT_ENCEPH,Encephalitis
+FUNC,,,FUNC_TN1,Trigeminal Neuralgia Type 1 (>50% episodic)
+FUNC,,,FUNC_TN2,Trigeminal Neuralgia Type 2 (>50% constant)
+FUNC,,,FUNC_TN_SYMP,Symptomatic TN (MS-related)
+FUNC,,,FUNC_TN_NEUROPATH,Trigeminal Neuropathic Pain
+FUNC,,,FUNC_HFS,Hemifacial Spasm
+FUNC,,,FUNC_GPN,Glossopharyngeal Neuralgia
+FUNC,,,FUNC_MOVE_DIS,Movement Disorder (DBS candidate)
+FUNC,,,FUNC_EPILEPSY,Epilepsy Surgery
+FUNC,,,FUNC_PAIN_CHRONIC,Chronic Pain Syndrome
+FUNC,,,FUNC_SPASTICITY,Spasticity (ITB candidate)
+PEDS,,,PEDS_CRANIO_SAGI,Sagittal Craniosynostosis
+PEDS,,,PEDS_CRANIO_CORON,Coronal Craniosynostosis
+PEDS,,,PEDS_CRANIO_METOP,Metopic Craniosynostosis
+PEDS,,,PEDS_CRANIO_LAMB,Lambdoid Craniosynostosis
+PEDS,,,PEDS_CRANIO_SYND,Syndromic Craniosynostosis
+PEDS,,,PEDS_CHIARI_1,Chiari Malformation Type 1
+PEDS,,,PEDS_CHIARI_2,Chiari Malformation Type 2
+PEDS,,,PEDS_MMC,Myelomeningocele
+PEDS,,,PEDS_TETHER,Tethered Cord
+PEDS,,,PEDS_ENCEPH,Encephalocele
+PEDS,,,PEDS_ARACHNOID,Arachnoid Cyst
+PEDS,,,PEDS_LIPOMA,Spinal Lipoma
+PEDS,,,PEDS_DERMOID,Dermoid/Epidermoid
+PEDS,,,PEDS_HYDRO_CONG,Congenital Hydrocephalus
+PERIPH,,,PERIPH_CTS,Carpal Tunnel Syndrome
+PERIPH,,,PERIPH_CUBITAL,Cubital Tunnel Syndrome
+PERIPH,,,PERIPH_GUYON,Guyon's Canal Syndrome
+PERIPH,,,PERIPH_THORACIC,Thoracic Outlet Syndrome
+PERIPH,,,PERIPH_BRACHIAL,Brachial Plexus Injury
+PERIPH,,,PERIPH_TUMOR,Peripheral Nerve Tumor
+PERIPH,,,PERIPH_TRAUMA_MILD,Nerve Injury - Mild (Sunderland 1-2)
+PERIPH,,,PERIPH_TRAUMA_SEV,Nerve Injury - Severe (Sunderland 3-5)
+PERIPH,,,PERIPH_PERONEAL,Peroneal Nerve Palsy
+PERIPH,,,PERIPH_MERALGIA,Meralgia Paresthetica
+PERIPH,,,PERIPH_TARSAL,Tarsal Tunnel Syndrome
+OTHER,,,OTHER_NONSURG,Non-Surgical Consultation
+OTHER,,,OTHER_NORMAL,Normal Findings
+OTHER,,,OTHER_UNCLEAR,Unclear Diagnosis
+OTHER,,,OTHER_NEURO_ONLY,Neurology-Only Condition
+OTHER,,,OTHER_FOLLOWUP,Follow-up Visit
+OTHER,,,OTHER_SECOND_OPIN,Second Opinion

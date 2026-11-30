@@ -1,0 +1,22 @@
+{
+ "config": {
+  "run_id": "rep2",
+  "synthetic": true
+ },
+ "summary": {
+  "n_requests": 400,
+  "token_totals": {
+   "input_tokens": 360000,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1200000,
+   "output_tokens": 60000,
+   "thinking_tokens": 0
+  },
+  "cost_usd": 0.0,
+  "cost_per_1000_events_usd": 0.0
+ },
+ "failures": [],
+ "retries": [],
+ "batches": [],
+ "files_sha256": {}
+}

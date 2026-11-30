@@ -1,0 +1,41 @@
+# --- credentials
+.env
+.env.*
+!.env.example
+*.key
+*secret*
+
+# --- restricted clinical data and model outputs (never commit)
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.xlsx
+*.xls
+data/*
+!data/README.md
+!data/DATA_DICTIONARY.md
+!data/aggregate/
+!data/synthetic/
+restricted/
+outputs/*
+!outputs/README.md
+
+# --- batch files, raw responses, logs
+batches*.json
+*batch*.json
+results_raw*
+records*
+responses*
+requests*
+*.log
+
+# --- Python
+__pycache__/
+*.pyc
+.venv*/
+
+# --- synthetic demonstration files are allowed
+!data/synthetic/annotation.db
+!data/synthetic/raw/model_run/
+!data/synthetic/raw/model_run/responses_B4.jsonl

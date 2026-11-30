@@ -1,0 +1,229 @@
+{
+ "type": "object",
+ "properties": {
+  "reasoning": {
+   "type": "string"
+  },
+  "primary_category": {
+   "type": "string",
+   "enum": [
+    "TRAUMA",
+    "VASC",
+    "TUMOR",
+    "SPINE_DEG",
+    "HYDRO",
+    "INFECT",
+    "FUNC",
+    "PEDS",
+    "PERIPH",
+    "OTHER"
+   ]
+  },
+  "subcategory": {
+   "anyOf": [
+    {
+     "type": "string",
+     "enum": [
+      "TRAUMA_TBI_MILD",
+      "TRAUMA_TBI_MOD",
+      "TRAUMA_TBI_SEV",
+      "TRAUMA_SDH_ACUTE",
+      "TRAUMA_SDH_SUBACUTE",
+      "TRAUMA_SDH_CHRONIC",
+      "TRAUMA_EDH",
+      "TRAUMA_SAH",
+      "TRAUMA_CONTUSION",
+      "TRAUMA_SKULL",
+      "TRAUMA_SPINE_CERV",
+      "TRAUMA_SPINE_THOR",
+      "TRAUMA_SPINE_LUMB",
+      "TRAUMA_SCI",
+      "TRAUMA_PENETRATING",
+      "VASC_SAH_ANEUR",
+      "VASC_SAH_NONANEUR",
+      "VASC_ANEUR_UNRUPT",
+      "VASC_ICH_HYPERT",
+      "VASC_ICH_LOBAR",
+      "VASC_ICH_INFRATENT",
+      "VASC_AVM",
+      "VASC_DAVF",
+      "VASC_CAVERNOMA",
+      "VASC_STROKE_LVO",
+      "VASC_STROKE_OTHER",
+      "VASC_MOYA",
+      "VASC_DISSECTION",
+      "TUMOR_GLIOMA_LG",
+      "TUMOR_GLIOMA_HG",
+      "TUMOR_GBM",
+      "TUMOR_MENING",
+      "TUMOR_PITUIT",
+      "TUMOR_SCHWAN",
+      "TUMOR_META_SINGLE",
+      "TUMOR_META_MULT",
+      "TUMOR_META_SPINE",
+      "TUMOR_SKULL_BASE",
+      "TUMOR_SPINE_PRIM",
+      "TUMOR_INTRAVENT",
+      "TUMOR_PEDIATRIC",
+      "SPINE_CERV_DISC",
+      "SPINE_CERV_STEN",
+      "SPINE_CERV_MYEL",
+      "SPINE_LUMB_DISC",
+      "SPINE_LUMB_STEN",
+      "SPINE_FORAM_STEN",
+      "SPINE_SPONDY",
+      "SPINE_THOR_DISC",
+      "SPINE_INSTAB",
+      "SPINE_FACET",
+      "SPINE_ADJACENT",
+      "HYDRO_NPH",
+      "HYDRO_OBSTRUCT",
+      "HYDRO_COMM",
+      "HYDRO_ACUTE",
+      "HYDRO_SHUNT_MAL",
+      "HYDRO_SHUNT_INF",
+      "HYDRO_ETV_FAIL",
+      "HYDRO_IIH",
+      "HYDRO_CSF_LEAK",
+      "HYDRO_SLIT_VENT",
+      "HYDRO_CONG",
+      "INFECT_ABSCESS_BRAIN",
+      "INFECT_ABSCESS_EPID_CRAN",
+      "INFECT_ABSCESS_EPID_SPIN",
+      "INFECT_EMPYEMA",
+      "INFECT_MENING_BACT",
+      "INFECT_MENING_OTHER",
+      "INFECT_VENTRIC",
+      "INFECT_DISCITIS",
+      "INFECT_DEVICE",
+      "INFECT_POSTOP",
+      "INFECT_ENCEPH",
+      "FUNC_TN1",
+      "FUNC_TN2",
+      "FUNC_TN_SYMP",
+      "FUNC_TN_NEUROPATH",
+      "FUNC_HFS",
+      "FUNC_GPN",
+      "FUNC_MOVE_DIS",
+      "FUNC_EPILEPSY",
+      "FUNC_PAIN_CHRONIC",
+      "FUNC_SPASTICITY",
+      "PEDS_CRANIO_SAGI",
+      "PEDS_CRANIO_CORON",
+      "PEDS_CRANIO_METOP",
+      "PEDS_CRANIO_LAMB",
+      "PEDS_CRANIO_SYND",
+      "PEDS_CHIARI_1",
+      "PEDS_CHIARI_2",
+      "PEDS_MMC",
+      "PEDS_TETHER",
+      "PEDS_ENCEPH",
+      "PEDS_ARACHNOID",
+      "PEDS_LIPOMA",
+      "PEDS_DERMOID",
+      "PEDS_HYDRO_CONG",
+      "PERIPH_CTS",
+      "PERIPH_CUBITAL",
+      "PERIPH_GUYON",
+      "PERIPH_THORACIC",
+      "PERIPH_BRACHIAL",
+      "PERIPH_TUMOR",
+      "PERIPH_TRAUMA_MILD",
+      "PERIPH_TRAUMA_SEV",
+      "PERIPH_PERONEAL",
+      "PERIPH_MERALGIA",
+      "PERIPH_TARSAL",
+      "OTHER_NONSURG",
+      "OTHER_NORMAL",
+      "OTHER_UNCLEAR",
+      "OTHER_NEURO_ONLY",
+      "OTHER_FOLLOWUP",
+      "OTHER_SECOND_OPIN"
+     ]
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "confidence": {
+   "type": "string",
+   "enum": [
+    "H",
+    "M",
+    "L"
+   ]
+  },
+  "disposition": {
+   "anyOf": [
+    {
+     "type": "string",
+     "enum": [
+      "discharge",
+      "admission",
+      "surgery",
+      "unknown"
+     ]
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "gcs": {
+   "anyOf": [
+    {
+     "type": "integer",
+     "enum": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "trauma_mechanism": {
+   "anyOf": [
+    {
+     "type": "string",
+     "enum": [
+      "fall",
+      "traffic",
+      "assault",
+      "sport",
+      "work",
+      "gunshot",
+      "other",
+      "unknown"
+     ]
+    },
+    {
+     "type": "null"
+    }
+   ]
+  }
+ },
+ "required": [
+  "reasoning",
+  "primary_category",
+  "subcategory",
+  "confidence",
+  "disposition",
+  "gcs",
+  "trauma_mechanism"
+ ],
+ "additionalProperties": false
+}

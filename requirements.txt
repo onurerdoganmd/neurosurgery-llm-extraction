@@ -1,0 +1,9 @@
+# Statistical analysis (analysis/scripts 00-04, 06-07, analysis/sensitivity, analysis/opus): Python standard library only.
+# Verified with CPython 3.14.0 (statistical steps) and CPython 3.13.5 (all steps, including tables and figures).
+#
+# Tables and figures (05_tables_figures.py, 08_supplementary_tables.py), versions of the verification environment:
+python-docx==1.1.2
+matplotlib==3.10.3
+numpy==2.5.4
+pillow==13.0.0
+lxml==6.1.3
